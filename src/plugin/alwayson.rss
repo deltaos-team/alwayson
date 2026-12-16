@@ -1,0 +1,26 @@
+// ECom registration of ALWAYS ON (screensaver plugin interface 0x101F87F8), one entry per skin.
+// Implementation UID of skin N = 0xE6C10A60 + N (see aouids.h). Themes shows the plugin's Name().
+// Copyright (C) 2026 ΔN1 team. GPLv3, see LICENSE.
+#include <ecom/registryinfo.rh>
+
+RESOURCE REGISTRY_INFO theInfo
+    {
+    dll_uid = 0xE6C10A51;
+    interfaces =
+        {
+        INTERFACE_INFO
+            {
+            interface_uid = 0x101F87F8;
+            implementations =
+                {
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A61; version_no = 1; display_name = "ALWAYS ON Minimal"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A62; version_no = 1; display_name = "ALWAYS ON Triangle"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A63; version_no = 1; display_name = "ALWAYS ON Viewfinder"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A64; version_no = 1; display_name = "ALWAYS ON Pixel"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A65; version_no = 1; display_name = "ALWAYS ON Tiny"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A66; version_no = 1; display_name = "ALWAYS ON Analog"; default_data = ""; opaque_data = "00"; },
+                IMPLEMENTATION_INFO { implementation_uid = 0xE6C10A67; version_no = 1; display_name = "ALWAYS ON Nixie"; default_data = ""; opaque_data = "00"; }
+                };
+            }
+        };
+    }

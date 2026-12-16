@@ -1,0 +1,5 @@
+build/
+sis/
+*.o
+*.sym
+*.sis
