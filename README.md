@@ -45,3 +45,6 @@ layout); the skins of the release package are not part of this repository.
 GPLv3 covers the source code only. The DeltaGrid font and the ΔN1 design © ΔN1. All rights reserved.
 
 ΔN1 team
+
+---
+<sub>Nokia, N-Gage and Symbian are trademarks of their respective owners. ΔN1 is not affiliated with them. But we dream about it.</sub>
